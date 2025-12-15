@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Buen Sabor</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Logo El Buen Sabor">
+    <div>
+        <h1>El Buen Sabor</h1>
+        <p>Comida que enamora</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#usuario">Usuario</a>
+    <a href="#menu">Menú</a>
+    <a href="#delivery">Delivery</a>
+</nav>
+
+<div class="container">
+
+    <section id="usuario" class="login">
+        <h2>Ingreso de Usuario</h2>
+        <label>Usuario</label>
+        <input type="text" placeholder="Ingrese su nombre">
+
+        <label>Tipo de pedido</label>
+        <select>
+            <option>En el local</option>
+            <option>Delivery</option>
+        </select>
+    </section>
+
+    <section id="menu">
+        <h2>Seleccione sus platos</h2>
+        <div class="menu">
+            <div class="card">
+                <h3>Lomo Saltado</h3>
+                <p>S/ 25.00</p>
+                <input type="checkbox"> Seleccionar
+            </div>
+            <div class="card">
+                <h3>Ají de Gallina</h3>
+                <p>S/ 22.00</p>
+                <input type="checkbox"> Seleccionar
+            </div>
+            <div class="card">
+                <h3>Ceviche</h3>
+                <p>S/ 30.00</p>
+                <input type="checkbox"> Seleccionar
+            </div>
+            <div class="card">
+                <h3>Arroz con Pollo</h3>
+                <p>S/ 20.00</p>
+                <input type="checkbox"> Seleccionar
+            </div>
+        </div>
+    </section>
+
+    <section id="delivery" class="login">
+        <h2>Datos para Delivery</h2>
+        <input type="text" placeholder="Dirección">
+        <input type="text" placeholder="Referencia">
+        <button>Realizar Pedido</button>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2025 El Buen Sabor | Servicio de Delivery</p>
+</footer>
+
+</body>
+</html>     
